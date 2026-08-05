@@ -12,6 +12,6 @@ build-image:
 	docker buildx build \
 		-f ./docker/golang.Dockerfile \
 		--platform linux/amd64,linux/arm64 \
-		-t riandyrn/gowa:latest \
-		-t riandyrn/gowa:v7.10.3 \
+		-t alfanzain/gowa:latest \
+		-t alfanzain/gowa:v7.10.3 \
 		--push .
